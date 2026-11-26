@@ -8,6 +8,7 @@ import { site } from "@/data/site";
 import SmoothScroll from "@/components/SmoothScroll";
 import SiteNav from "@/components/SiteNav";
 import Footer from "@/components/Footer";
+import OjdznCredit from "../components/OjdznCredit";
 
 export const metadata = {
   metadataBase: new URL(site.url),
@@ -44,6 +45,7 @@ export default function RootLayout({ children }) {
           {children}
         </main>
         <Footer />
+        <OjdznCredit from="lanre-arts" />
       </body>
     </html>
   );
